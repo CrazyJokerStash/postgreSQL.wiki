@@ -81,3 +81,17 @@ Run :
 `python3 lib/python3.x/site-packages/pgadmin4/pgAdmin4.py`
 
 Pour y acceder, saisir l'ip de ubuntu + :5050 (le port) ou alors http://localhost:5050
+
+Ne pas oublier de metttre un mot de passe à l'utilisateur appli_web aussi non ça ne fonctionnera pas.
+
+Pour cela, faire : 
+
+`sudo -i -u appli_web`
+
+`psql`
+
+`\password`
+
+et definir le mot de passe, puis quitter avec `\q`
+
+Retourner dans la base de données et saisir les informations, puis valider.
