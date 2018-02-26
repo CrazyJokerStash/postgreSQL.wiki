@@ -80,7 +80,7 @@ Run :
 
 `python3 lib/python3.x/site-packages/pgadmin4/pgAdmin4.py`
 
-Pour y acceder, saisir l'ip de ubuntu + :5050 (le port) ou alors http://localhost:5050
+Pour y acceder, saisir 127.0.0.1:5050 ou alors http://localhost:5050
 
 Ne pas oublier de metttre un mot de passe à l'utilisateur appli_web aussi non ça ne fonctionnera pas.
 
