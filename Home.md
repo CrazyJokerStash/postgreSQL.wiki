@@ -56,7 +56,7 @@ Pour installer pgAdmin4
 
 Editer le fichier :
 
-`nano lib/python3.x/site-packages/pgadmin4/config_local.py`
+`sudo nano lib/python3.x/site-packages/pgadmin4/config_local.py`
 
 Avec :
 
