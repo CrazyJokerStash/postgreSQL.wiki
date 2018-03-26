@@ -36,7 +36,7 @@ Pour ajouter le nouvel utilisateur (afin de pouvoir faire un sudo -u -i appli_we
 
 Maintenant, vous pouvez vous connecter avec :
 
-`$ sudo -u -i appli_web`
+`$ sudo -i -u appli_web`
 
 # pgAdmin
 
