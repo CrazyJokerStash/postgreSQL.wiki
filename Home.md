@@ -1,4 +1,4 @@
-Cette fonction a été testée et elle est fonctionnelle sous Ubuntu 16.04 LTS 
+Cette fonction a été testée et fonctionne sous Ubuntu 16.04 LTS 
 
 # postgreSQL
 
