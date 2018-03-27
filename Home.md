@@ -1,3 +1,5 @@
+Cette fonction a été testée et elle est fonctionnelle sous Ubuntu 16.04 LTS 
+
 # postgreSQL
 
 Pour utiliser notre programme, merci de bien vouloir suivre les différentes étapes.
